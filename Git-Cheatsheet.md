@@ -17,3 +17,12 @@
 `$ git checkout -b <local-branch-name> origin/<remote-branch-name>`
 
     **Tips:** To create a local branch from remote branch, first, fetch all the branches from remote and then checkout the desired branch from remote
+
+* perform commit   
+`$ git commit -m "initial commit"`
+
+* perform push [move data into remote branch]   
+`$ git push origin <remote branch>`
+
+* perform pull [get data from remote]   
+`$ git pull origin <remote branch>`
