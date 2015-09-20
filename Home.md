@@ -1,1 +1,1 @@
-Welcome to the seleniumworks wiki!
+# [GitHub Basics](https://github.com/prashanth-sams/seleniumworks/wiki/GitHub-Basics)
