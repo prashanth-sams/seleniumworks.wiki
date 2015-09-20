@@ -15,3 +15,5 @@
 
 * create a local branch from the existing remote branch   
 `$ git checkout -b <local-branch-name> origin/<remote-branch-name>`
+
+    **Tips:** To create a local branch from remote branch, first, fetch all the branches from remote and then checkout the desired branch from remote
