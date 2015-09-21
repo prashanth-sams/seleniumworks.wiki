@@ -26,3 +26,6 @@
 
 * perform pull [get data from remote]   
 `$ git pull origin <remote branch>`
+
+* remove all the deleted files
+`$ git rm .`
