@@ -2,4 +2,4 @@
 
 ### [Git Cheatsheet](https://github.com/prashanth-sams/seleniumworks/wiki/Git-Cheatsheet)
 
-### [GitHub Guides | Mastering Markdown .md](https://github.com/prashanth-sams/seleniumworks/wiki/Git-Cheatsheet)
+### [GitHub Guides | Mastering Markdown .md](https://guides.github.com/features/mastering-markdown/)
