@@ -5,3 +5,5 @@
 * Extract the jar files
 
 * Copy and paste them under lib folder in Ant_Home Directory
+
+* Make sure you point the right mailhost value and mailport value [say, gmail or yahoo]
